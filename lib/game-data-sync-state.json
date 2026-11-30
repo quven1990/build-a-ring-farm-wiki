@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-11-23T21:37:12.307Z",
+  "lastSyncedAt": "2026-11-30T22:50:13.721Z",
   "sources": [
     {
       "id": "pgg-seeds",
@@ -151,6 +151,10 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-11-30",
+      "summary": "Synced 51 seeds & 9 mutations from 3 public lists. No consensus field changes this run."
+    },
     {
       "date": "2026-11-23",
       "summary": "Synced 51 seeds & 9 mutations from 3 public lists. No consensus field changes this run."
