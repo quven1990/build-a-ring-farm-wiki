@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-11-30T21:49:24.665Z",
+  "lastSyncedAt": "2026-12-07T22:19:18.336Z",
   "sources": [
     {
       "id": "progameguides",
@@ -123,6 +123,10 @@
   "archived": [],
   "changelog": [
     {
+      "date": "2026-12-07",
+      "summary": "13 codes matched across 5 public gaming lists."
+    },
+    {
       "date": "2026-11-30",
       "summary": "13 codes matched across 5 public gaming lists."
     },
@@ -237,10 +241,6 @@
     {
       "date": "2026-05-31",
       "summary": "7 codes matched across 7 public gaming lists. Dropped: RELATED."
-    },
-    {
-      "date": "2026-05-31",
-      "summary": "Synced 7 codes from 10/10 public sources. Removed from public lists: RELATED."
     }
   ]
 }
