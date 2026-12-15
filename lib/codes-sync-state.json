@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-07T22:19:18.336Z",
+  "lastSyncedAt": "2026-12-15T05:56:24.113Z",
   "sources": [
     {
       "id": "progameguides",
@@ -123,6 +123,10 @@
   "archived": [],
   "changelog": [
     {
+      "date": "2026-12-15",
+      "summary": "13 codes matched across 5 public gaming lists."
+    },
+    {
       "date": "2026-12-07",
       "summary": "13 codes matched across 5 public gaming lists."
     },
@@ -233,10 +237,6 @@
     {
       "date": "2026-06-01",
       "summary": "8 codes matched across 7 public gaming lists. New: 250KUSERS. Dropped: RELATED."
-    },
-    {
-      "date": "2026-05-31",
-      "summary": "7 codes matched across 7 public gaming lists. Dropped: RELATED."
     },
     {
       "date": "2026-05-31",
